@@ -1,2 +1,2 @@
-# Administrasi dan Analisis Sumber Daya Manusia PT Adyaraksa
+# Administrasi dan Analisis SDM PT Adyaraksa
 Pengolahan, pengelolaan, rekapitulasi, dan analisis data HR &amp; Payroll PT Adyaraksa menggunakan Microsoft Excel untuk mendukung administrasi kepegawaian, evaluasi karyawan, pengelolaan kompensasi, serta perencanaan tenaga kerja.
